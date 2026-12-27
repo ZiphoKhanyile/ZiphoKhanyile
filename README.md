@@ -64,7 +64,7 @@ Each one is a working system with a real database behind it, not a tutorial clon
 <img src="assets/candles.svg" alt="Decorative animated candlestick chart. Illustrative data, not a live market feed." width="100%">
 </div>
 
-I usally watch the markets, and Untilt exists because the hardest part of trading is behaving, not predicting. Discipline over prediction. There's usually something playing while I code, too.
+I usually watch the markets, and Untilt exists because the hardest part of trading is behaving, not predicting. Discipline over prediction. There's usually something playing while I code, too.
 
 <br>
 
