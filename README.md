@@ -4,7 +4,8 @@
 
 <br>
 
-[**Email**](mailto:Khanyilezipho1@gmail.com) &nbsp;·&nbsp; [**WhatsApp**](https://wa.me/27769334328) &nbsp;·&nbsp; [**Untilt (live)**](https://untilt.co.za) &nbsp;·&nbsp; [**Repositories**](https://github.com/ZiphoKhanyile?tab=repositories)
+[**Email**](mailto:Khanyilezipho1@gmail.com) &nbsp;·&nbsp; [**WhatsApp**](https://wa.me/27769334328) &nbsp;·&nbsp; [**Untilt (live)**](https://untilt.co.za) &nbsp;·&nbsp; [**Repositories**](https://github.com/ZiphoKhanyile?tab=repositories)&nbsp;·&nbsp;
+[**LinkedIn**](https://www.linkedin.com/in/zipho-thabiso-khanyile-b60868333/)&nbsp;·&nbsp;[**Portfolio**](https://zipho-portfolio.netlify.app/#projects)
 
 <!-- TODO: add your portfolio link here once it's live, e.g. [**Portfolio**](https://your-site.netlify.app) -->
 <!-- TODO: add LinkedIn here when you have the URL -->
