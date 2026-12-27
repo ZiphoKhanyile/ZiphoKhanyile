@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Terminal animation: whoami — Zipho Khanyile, IT Support Technician and Junior Developer. Web apps on Supabase, co-founder of Techflow Solutions. Interests: code, trading, music." width="100%">
+<img src="assets/banner.svg" alt="Terminal animation: whoami — Zipho Khanyile, IT Support Technician and Junior Developer. Web apps on Supabase, co-founder of Techflow Solutions. Interests: code, financial markets, music." width="100%">
 
 <br>
 
@@ -64,7 +64,7 @@ Each one is a working system with a real database behind it, not a tutorial clon
 <img src="assets/candles.svg" alt="Decorative animated candlestick chart. Illustrative data, not a live market feed." width="100%">
 </div>
 
-I trade forex, and Untilt exists because the hardest part of trading is behaving, not predicting. Discipline over prediction. There's usually something playing while I code, too.
+I usally watch the markets, and Untilt exists because the hardest part of trading is behaving, not predicting. Discipline over prediction. There's usually something playing while I code, too.
 
 <br>
 
