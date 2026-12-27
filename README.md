@@ -20,7 +20,7 @@ I'm an **IT Support Technician and Junior Developer** from **Durban, South Afric
 
 I build full-stack web apps on **Supabase** for real clients as well as university work, and I do the whole job: design, database, backend, deployment and the support call afterwards. Being the person who also fixes the machines means I care about what breaks when real people use something.
 
-I co-founded **Techflow Solutions** with Kevin Manzini (computer repairs, plus web hosting and domains for companies), and I designed, built and launched **[Untilt](https://untilt.co.za)**, a trading-discipline journal with recurring billing.
+I co-founded **Techflow Solutions** (computer repairs, plus web hosting and domains for companies), and I designed, built and launched **[Untilt](https://untilt.co.za)**, a trading-discipline journal with recurring billing.
 
 <br>
 
