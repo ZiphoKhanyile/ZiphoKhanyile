@@ -1,11 +1,10 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Terminal animation: whoami — Zipho Khanyile, IT Support Technician and Junior Developer. Web apps on Supabase, co-founder of Techflow Solutions. Interests: code, financial markets, music." width="100%">
+<img src="assets/banner.svg" alt="Terminal animation: whoami — Zipho Khanyile, Junior Full-Stack Developer. React, Next.js and Supabase, plus IT support through Techflow Solutions. Interests: code and music." width="100%">
 
 <br>
 
-[**Email**](mailto:Khanyilezipho1@gmail.com) &nbsp;·&nbsp; [**WhatsApp**](https://wa.me/27769334328) &nbsp;·&nbsp; [**Untilt (live)**](https://untilt.co.za) &nbsp;·&nbsp; [**Repositories**](https://github.com/ZiphoKhanyile?tab=repositories)&nbsp;·&nbsp;
-[**LinkedIn**](https://www.linkedin.com/in/zipho-thabiso-khanyile-b60868333/)&nbsp;·&nbsp;[**Portfolio**](https://zipho-portfolio.netlify.app/#projects)
+[**Email**](mailto:Khanyilezipho1@gmail.com) &nbsp;·&nbsp; [**WhatsApp**](https://wa.me/27769334328) &nbsp;·&nbsp; [**Untilt (live)**](https://untilt.co.za) &nbsp;·&nbsp; [**Repositories**](https://github.com/ZiphoKhanyile?tab=repositories)
 
 <!-- TODO: add your portfolio link here once it's live, e.g. [**Portfolio**](https://your-site.netlify.app) -->
 <!-- TODO: add LinkedIn here when you have the URL -->
@@ -16,28 +15,27 @@
 
 ## `// 01 — about`
 
-I'm an **IT Support Technician and Junior Developer** from **Durban, South Africa**, finishing a Diploma in Information Technology at Mangosuthu University of Technology (2024 – 2026).
+I'm a **Junior Full-Stack Developer** from **Durban, South Africa**, finishing a Diploma in Information Technology at Mangosuthu University of Technology (2024 – 2026).
 
-I build full-stack web apps on **Supabase** for real clients as well as university work, and I do the whole job: design, database, backend, deployment and the support call afterwards. Being the person who also fixes the machines means I care about what breaks when real people use something.
+I build web apps on **Supabase**, **React** and **Next.js** for real clients as well as university work, and I do the whole job: design, database, backend, deployment and the support afterwards. I designed, built and launched **[Untilt](https://untilt.co.za)**, a trading-discipline journal with recurring billing, and my repos include marketplaces, an ordering system, a booking dashboard and a desktop inventory app.
 
-I co-founded **Techflow Solutions** (computer repairs, plus web hosting and domains for companies), and I designed, built and launched **[Untilt](https://untilt.co.za)**, a trading-discipline journal with recurring billing.
+On the side I run **Techflow Solutions** with my co-founder Kevin Manzini: computer repairs, plus web hosting and domains for companies. It keeps me close to real users, and it's why I think about what breaks when people actually use something I've built.
 
 <br>
 
 ## `// 02 — stack`
 
 <div align="center">
-<img src="assets/stack.svg" alt="Looping conveyor belt of tools coming out of an npm install terminal: HTML, CSS, JavaScript, TypeScript, React, Next.js, Node.js, Vite, Supabase, PostgreSQL, C#, Python, Laravel, Tailwind, Netlify, Cloudflare, GitHub, Jira, Visual Studio, Claude and GitHub Copilot." width="100%">
+<img src="assets/stack.svg" alt="Looping conveyor belt of tools coming out of an npm install terminal: HTML, CSS, JavaScript, TypeScript, React, Next.js, Node.js, Vite, Supabase, PostgreSQL, MySQL, C#, Python, Laravel, Tailwind, Netlify, Cloudflare, GitHub, Jira, VS Code, Visual Studio, Claude Code, Claude and GitHub Copilot." width="100%">
 </div>
 
 ```text
 stack/
 ├─ frontend       HTML · CSS · JavaScript · TypeScript · React · Next.js · Tailwind
-├─ backend+data   Supabase (PostgreSQL) · SQL · Node.js · Python · C# · Laravel
-├─ tools          GitHub · Jira · Visual Studio · Vite · Netlify · Cloudflare · Paystack
-├─ ai             Claude · GitHub Copilot
-└─ it-support     Windows install & config · hardware diagnosis & repair
-                  customer support · web hosting & domains
+├─ backend+data   Supabase (PostgreSQL) · MySQL · SQL Server · Node.js · Python · C# · Laravel
+├─ tools          GitHub · VS Code · Visual Studio · Vite · Jira · Netlify · Cloudflare · Paystack
+├─ ai             Claude Code · Claude · GitHub Copilot
+└─ it-support     Windows install & config · hardware repair · web hosting & domains
 ```
 
 <br>
@@ -58,13 +56,13 @@ Each one is a working system with a real database behind it, not a tutorial clon
 
 <br>
 
-## `// 04 — off the clock`
+## `// 04 — techflow solutions`
 
-<div align="center">
-<img src="assets/candles.svg" alt="Decorative animated candlestick chart. Illustrative data, not a live market feed." width="100%">
-</div>
+The IT-support side of what I do. With my co-founder Kevin Manzini I run a Durban business that:
 
-I usually watch the markets, and Untilt exists because the hardest part of trading is behaving, not predicting. Discipline over prediction. There's usually something playing while I code, too.
+- repairs and diagnoses desktops and laptops, and installs and configures Windows
+- hosts websites and sets up domains for companies
+- supports customers directly, in plain language
 
 <br>
 
@@ -76,7 +74,7 @@ I usually watch the markets, and Untilt exists because the hardest part of tradi
 
 ## `// 05 — say hi`
 
-Looking for an **IT support** or **junior developer** role, or need something built? Email is best, WhatsApp is fastest.
+Open to **junior software developer** roles, and happy to talk about freelance builds. Email is best, WhatsApp is fastest. IT support and hosting enquiries go through Techflow.
 
 ```text
 email     Khanyilezipho1@gmail.com
@@ -86,6 +84,6 @@ based in  Durban, South Africa
 
 <div align="center">
 
-<sub>Ship small. Fix properly. Keep learning.</sub>
+<sub>Ship small. Fix properly. Keep learning. Usually with music on.</sub>
 
 </div>
