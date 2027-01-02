@@ -4,7 +4,7 @@
 
 <br>
 
-[**Portfolio**](https://zipho-portfolio.netlify.app) &nbsp;·&nbsp; [**LinkedIn**](https://www.linkedin.com/in/zipho-thabiso-khanyile) &nbsp;·&nbsp; [**Email**](mailto:Khanyilezipho1@gmail.com) &nbsp;·&nbsp; [**WhatsApp**](https://wa.me/27769334328) &nbsp;·&nbsp; [**Untilt (live)**](https://untilt.co.za)
+[**Portfolio**](https://zipho-portfolio.netlify.app) &nbsp;·&nbsp; [**LinkedIn**](https://www.linkedin.com/in/zipho-thabiso-khanyile-b60868333/) &nbsp;·&nbsp; [**Email**](mailto:Khanyilezipho1@gmail.com) &nbsp;·&nbsp; [**WhatsApp**](https://wa.me/27769334328) &nbsp;·&nbsp; [**Untilt (live)**](https://untilt.co.za)
 
 </div>
 
